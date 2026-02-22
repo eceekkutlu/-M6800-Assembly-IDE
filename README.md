@@ -7,6 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com)
+[![GitHub Stars](https://img.shields.io/github/stars/eceekkutlu/M6800-Assembly-IDE?style=social)](https://github.com/eceekkutlu/M6800-Assembly-IDE)
 
 *A full-featured IDE that combines a powerful two-pass assembler with a cycle-accurate simulator for the legendary Motorola 6800 processor.*
 
@@ -81,8 +82,8 @@ M6800 Assembly IDE is a comprehensive development suite designed for learning, t
 
 ```bash
 # Clone the repository
-git clone https://github.com/eceekkutlu/M6800_SDK.git
-cd M6800_SDK
+git clone https://github.com/eceekkutlu/M6800-Assembly-IDE.git
+cd M6800-Assembly-IDE
 
 # Run the IDE
 python main.py
@@ -337,8 +338,8 @@ Contributions are welcome! Here's how you can help:
 
 ### Development Setup
 ```bash
-git clone https://github.com/eceekkutlu/M6800_SDK.git
-cd M6800_SDK
+git clone https://github.com/eceekkutlu/M6800-Assembly-IDE.git
+cd M6800-Assembly-IDE
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -362,8 +363,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Ece Kutlu**
 - GitHub: [@eceekkutlu](https://github.com/eceekkutlu)
+- Project: [M6800-Assembly-IDE](https://github.com/eceekkutlu/M6800-Assembly-IDE)
 
 ---
 
