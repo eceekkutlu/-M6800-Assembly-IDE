@@ -1,0 +1,21 @@
+# M6800 Assembly IDE Requirements
+# Python 3.8+ required
+
+# Tkinter is usually included with Python, but if needed:
+# On Ubuntu/Debian: sudo apt-get install python3-tk
+# On Fedora: sudo dnf install python3-tkinter
+# On macOS: brew install python-tk
+
+# No additional dependencies required for core functionality
+# Standard library modules used:
+# - tkinter (GUI)
+# - tkinter.ttk (Themed widgets)
+# - tkinter.scrolledtext (Text editor)
+# - tkinter.filedialog (File operations)
+# - tkinter.messagebox (Dialogs)
+# - tkinter.simpledialog (Input dialogs)
+
+# Optional development dependencies
+# pytest>=7.0.0  # For unit testing
+# black>=22.0.0  # For code formatting
+# pylint>=2.12.0  # For code linting
